@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>模型设置 · AI 视频工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#182438;font:15px/1.7 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:24px clamp(16px,4vw,44px) 80px}nav,header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{padding-bottom:14px;border-bottom:1px solid #dbe0e7}a{color:#2152a6;text-decoration:none}h1{font-size:30px;letter-spacing:-1px;margin:28px 0 6px}h2{font-size:17px;margin:0}p{margin:5px 0;color:#506077}section{background:white;border:1px solid #dce2eb;border-radius:14px;margin:18px 0;padding:18px 22px}article{padding:17px 0;border-bottom:1px solid #e7ebf1}article:last-child{border-bottom:none;padding-bottom:0}article:first-child{padding-top:0}code,pre{font-size:14px;color:#164a79;white-space:pre-wrap;overflow-wrap:anywhere}pre{padding:12px 16px;border-radius:8px;background:#ecf3fb}button{background:#194ba1;border:0;color:white;border-radius:8px;padding:10px 18px;font:inherit;cursor:pointer}button:hover{background:#10316c}small{font-size:13px;color:#586982}strong{font-size:13px;border-radius:6px;background:#f1f3f6;padding:2px 10px;color:#526072}strong.ok{color:#156441;background:#dcf6e9}#status{font-weight:600;color:#183253}footer{display:flex;gap:24px;flex-wrap:wrap}ol{padding-left:22px}
+</style><script src="/setup.js" defer></script></head><body><main>
+<nav><b>AI 视频工作台</b><footer><a href="/">梗库与编剧</a><a href="/studio">进入制作台 →</a></footer></nav>
+<h1>接入自己的模型</h1><p>先配一个能写中文、按要求返回 JSON 的对话模型，就能写稿、拆场和生成提示词。手动编辑不需要密钥。</p>
+<section><h2>首次配置</h2><ol><li>在仓库根目录执行 <code>npm run setup</code>，创建本机专用的 <code>.env</code>。已有文件不会被覆盖。</li><li>用文本编辑器打开它，填写服务地址、模型 ID 和密钥。地址写到 API 根路径，省略 <code>/chat/completions</code>。本机无鉴权服务可留空密钥。</li><li>保存后点「重新检查」，再刷新工作台。请勿将配置、项目目录或服务回执发给他人。</li></ol><pre>WRITER_BASE_URL=
+WRITER_MODEL=
+WRITER_API_KEY=</pre><small>各角色的凭据相互独立。使用远端模型会把所选脚本、描述或对应素材发送给该服务，可能产生费用。</small></section>
+<header><div><h2 id="status" role="status">正在检查本地字段…</h2><small>不调用模型、不测试网络、不显示密钥。</small></div><button id="refresh">重新检查</button></header>
+<section id="roles"></section><footer><a href="/">打开编剧页</a><a href="/studio">打开制作台 →</a></footer></main></body></html>

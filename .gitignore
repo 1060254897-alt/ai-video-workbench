@@ -1,0 +1,22 @@
+# Deny new files by default. Explicitly opt in to source directories.
+/*
+!/.gitignore
+!/.env.example
+!/README.md
+!/package.json
+!/tools/
+!/webui/
+!/prompts/
+!/agents/
+!/tests/
+!/docs/
+**/.env*
+!/.env.example
+**/*.local.*
+**/*.log
+**/*.bak*
+**/*.tmp
+**/__pycache__/
+**/node_modules/
+**/.DS_Store
+**/_工作日志.md

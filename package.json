@@ -1,0 +1,13 @@
+{
+  "name": "ai-video-workbench",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local-first video writing and production workbench with configurable AI roles",
+  "type": "module",
+  "engines": {"node": ">=22.12"},
+  "scripts": {
+    "start": "node webui/server.mjs",
+    "setup": "node tools/setup.mjs",
+    "test": "node --test tests/workbench.test.mjs"
+  }
+}
